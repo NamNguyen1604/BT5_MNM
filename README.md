@@ -100,7 +100,9 @@ BƯỚC 6: SƠ ĐỒ MẠCH ĐIỀU PHỐI NODE-RED CHUẨN HÓA
 TẠO BẢNG TRONG MARIADB ĐỂ LƯU GIÁ VÀNG
 <img width="475" height="340" alt="image" src="https://github.com/user-attachments/assets/3bac8ad8-6971-4e17-a528-fdb368b39c06" />
 BẬT NỐT CÁC CONTAINER CÒN LẠI (INFLUXDB, GRAFANA, NODERED)
-Mở Node red 
+Mở Node red
+<img width="959" height="535" alt="image" src="https://github.com/user-attachments/assets/4cd37d5e-ddb7-44ed-bbea-901629266ece" />
+
 <img width="565" height="530" alt="image" src="https://github.com/user-attachments/assets/0c760f94-7c67-46f7-b9bb-d449d3227ad9" />
 <img width="563" height="539" alt="image" src="https://github.com/user-attachments/assets/59c6dea2-a6a5-4189-953d-c1a404f72253" />
 - Kết quả sau khi triển khai:
